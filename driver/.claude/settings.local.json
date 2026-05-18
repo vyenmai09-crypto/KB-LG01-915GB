@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//192.168.88.52/pi/ch34x_mphsi_master_linux-main/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
